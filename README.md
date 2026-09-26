@@ -1,3 +1,6 @@
+**NOTE: This repository has been archived. My maintained spin-off version of this module is at:**
+**[https://github.com/calusasoft/ctk-colorpicker-plus](https://github.com/calusasoft/ctk-colorpicker-plus)**
+
 # CTkColorPicker
 **A modern color picker made for customtkinter!**
 
